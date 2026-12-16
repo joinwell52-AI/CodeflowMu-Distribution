@@ -2,8 +2,8 @@
   "schema": "codeflowmu-update/v1",
   "product": "CodeFlowMu",
   "channel": "preview",
-  "version": "3.1.24",
-  "releaseCandidate": "V3.1.24-preview.3",
+  "version": "3.1.25",
+  "releaseCandidate": "V3.1.25-preview.1",
   "target": "win-x64",
   "profile": {
     "id": "customer-preview",
@@ -30,18 +30,18 @@
       "windows_use"
     ]
   },
-  "publishedAt": "2026-12-16T15:31:59.551Z",
-  "releaseNotesUrl": "https://github.com/joinwell52-AI/CodeflowMu-Distribution/releases/tag/v3.1.24-preview.3",
+  "publishedAt": "2026-12-16T16:56:15.772Z",
+  "releaseNotesUrl": "https://github.com/joinwell52-AI/CodeflowMu-Distribution/releases/tag/v3.1.25-preview.1",
   "mandatory": false,
   "artifact": {
-    "file": "CodeFlowMu-Setup-3.1.24-preview.3-win-x64.exe",
-    "url": "https://github.com/joinwell52-AI/CodeflowMu-Distribution/releases/download/v3.1.24-preview.3/CodeFlowMu-Setup-3.1.24-preview.3-win-x64.exe",
-    "size": 63126880,
-    "sha256": "ebb8ea0e43112c5336a2985fa98087123f6272632c64e7071a7eff34ab4845ea"
+    "file": "CodeFlowMu-Setup-3.1.25-preview.1-win-x64.exe",
+    "url": "https://github.com/joinwell52-AI/CodeflowMu-Distribution/releases/download/v3.1.25-preview.1/CodeFlowMu-Setup-3.1.25-preview.1-win-x64.exe",
+    "size": 63139975,
+    "sha256": "33a2d69e9836262f7f2a75e567b734f6024e81e0f930eb5ead7df3548a1b8fe9"
   },
   "signature": {
     "algorithm": "ed25519",
     "keyId": "preview-2026-01",
-    "value": "CV/PdN4Tq2qT5/CUgghu8yJYzKqbcoUOO1DklVwVy+gS1lG8ve/vsLKkzpCE616rIsQcwbHTDLAw4oq0tLrfBw=="
+    "value": "zFHo4cKbbsT6jTwuY3Y9mT6WqJWjst1y3a2+atbwZVYObs8nzC0EHxlqCoJlli3tp0GnC6W/YZv/zUw2QtHLCw=="
   }
 }
